@@ -82,6 +82,18 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      
+      {/* CONTACT */}
+      <section className={styles.contactSection} id="contact">
+        <div className={styles.contactInner}>
+          <div className="section-eyebrow">Get in touch</div>
+          <h2>Say <em>hello.</em></h2>
+          <p>Have a question, a suggestion, or just want to know what we're building next? We'd love to hear from you.</p>
+          <a href="mailto:hello@rhyea.com" className={styles.contactEmail}>
+            hello@rhyea.com
+          </a>
+        </div>
+      </section>
 
       <footer>
         <a href="/" className="footer-logo">rhyea</a>
