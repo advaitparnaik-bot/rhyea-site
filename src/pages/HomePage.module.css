@@ -113,28 +113,41 @@
 }
 
 .contactSection {
-  padding: 7rem 4rem;
+  padding: 6rem 4rem;
   background: var(--saffron-pale);
   text-align: center;
+  border-top: 1px solid rgba(232,103,10,0.15);
 }
-.contactInner { max-width: 560px; margin: 0 auto; }
+.contactInner {
+  max-width: 560px;
+  margin: 0 auto;
+}
 .contactInner h2 {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.5vw, 3.2rem); font-weight: 700;
-  letter-spacing: -0.02em; color: var(--ink); margin-bottom: 1rem;
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 1rem;
+  line-height: 1.15;
 }
 .contactInner h2 em { font-style: italic; color: var(--saffron); }
 .contactInner p {
-  font-size: 1rem; font-weight: 300; line-height: 1.8;
-  color: var(--ink-mid); margin-bottom: 2rem;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--ink-mid);
+  margin-bottom: 2.5rem;
 }
 .contactEmail {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  font-size: 1.3rem; font-weight: 500;
-  color: var(--saffron); text-decoration: none;
-  border-bottom: 2px solid rgba(232,103,10,0.3);
+  display: inline-block;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--saffron);
+  text-decoration: none;
+  border-bottom: 2px solid var(--saffron);
   padding-bottom: 0.25rem;
-  transition: border-color 0.2s, color 0.2s;
+  transition: color 0.2s, border-color 0.2s;
 }
 .contactEmail:hover { color: var(--saffron-deep); border-color: var(--saffron-deep); }
 
