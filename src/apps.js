@@ -78,7 +78,7 @@ Grihaz is built for the way Indian homes actually work — multiple people, mult
     name: "Suraksha",
     tagline: "Safety & security for your family",
     icon: "🛡️",
-    status: "coming-soon",
+    status: "live",
     appUrl: "https://rhyea.com/apps/suraksha",
 
     installOptions: [
