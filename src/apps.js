@@ -82,9 +82,9 @@ Grihaz is built for the way Indian homes actually work — multiple people, mult
     appUrl: "",
 
     installOptions: [
-      { type: "pwa",     label: "Web App (PWA)",  status: "coming-soon", url: "" },
-      { type: "android", label: "Android App",    status: "coming-soon", url: "" },
-      { type: "ios",     label: "iOS App",         status: "coming-soon", url: "" },
+      { type: "pwa",     label: "Dashboard",   status: "live",        url: "https://dashboard.suraksha.rhyea.com" },
+      { type: "android", label: "Android App", status: "coming-soon", url: "" },
+      { type: "ios",     label: "iOS App",     status: "coming-soon", url: "" },
     ],
 
     description: `Suraksha is being built to give Indian families peace of mind. More details coming soon.`,
