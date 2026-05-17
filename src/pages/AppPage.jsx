@@ -44,7 +44,7 @@ export default function AppPage() {
                       </div>
                       {opt.status === 'live' ? (
                         <a href={opt.url} className={styles.btnInstall} target="_blank" rel="noreferrer">
-                          Open & Install →
+                          Open {opt.label} →
                         </a>
                       ) : (
                         <span className={styles.btnInstallDisabled}>Coming soon</span>
