@@ -79,10 +79,10 @@ Grihaz is built for the way Indian homes actually work — multiple people, mult
     tagline: "Safety & security for your family",
     icon: "🛡️",
     status: "coming-soon",
-    appUrl: "",
+    appUrl: "https://rhyea.com/apps/suraksha",
 
     installOptions: [
-      { type: "pwa",     label: "Dashboard",   status: "live",        url: "https://dashboard.suraksha.rhyea.com" },
+      { type: "dashboard", label: "Dashboard", status: "live", url: "https://dashboard.suraksha.rhyea.com" },
       { type: "android", label: "Android App", status: "coming-soon", url: "" },
       { type: "ios",     label: "iOS App",     status: "coming-soon", url: "" },
     ],
